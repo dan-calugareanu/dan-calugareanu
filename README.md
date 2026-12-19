@@ -62,3 +62,4 @@ Je suis encore en recherche : si vous avez un poste ou un contact, n'hésitez pa
 ### Contact
 
 [LinkedIn](https://www.linkedin.com/in/dan-calugareanu-4097a0339) · [calugareanu.dan2002@gmail.com](mailto:calugareanu.dan2002@gmail.com)
+
